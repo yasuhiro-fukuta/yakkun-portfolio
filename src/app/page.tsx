@@ -97,7 +97,7 @@ export default function Home() {
         <h2 className="text-2xl font-semibold mb-6">Philosophy</h2>
         <Card className="p-6 md:p-8">
           <p className="text-zinc-200 leading-relaxed">
-            通過される町を、「滞在したくなる町」へ。<br />
+            Let's slide your life<br />
             宿・移動・案内・住まいを通じて、南木曽の暮らしと人に深く触れる体験をつくっています。
           </p>
         </Card>
